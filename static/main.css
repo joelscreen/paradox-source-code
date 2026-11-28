@@ -1,0 +1,105 @@
+body {
+    background-color: #000000;
+    margin: 0;
+    padding: 0;
+    color: #FFFFFF;
+    font-family: 'Arial', sans-serif;
+}
+
+.wallpaper-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1;
+}
+
+.wallpaper {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    filter: brightness(50%);
+}
+
+.container {
+    position: relative;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.files-container {
+    display: flex;
+    justify-content: center;
+}
+
+.files {
+    border-radius: 10px;
+    background-color: rgba(56, 55, 55, 0.7);
+    width: 50vw;
+    line-height: 1.5;
+    font-size: 28px;
+    padding: 10px;
+}
+
+.readme-container {
+    display: flex;
+    justify-content: center;
+}
+
+.readme {
+    border-radius: 10px;
+    background-color: rgba(56, 55, 55, 0.7);
+    width: 50vw;
+    line-height: 1.5;
+    font-size: 24px;
+    padding: 10px;
+}
+
+.panel {
+    margin: 10px;
+    width: auto;
+    background-color: rgba(56, 55, 55, 0.7);
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: end;
+}
+
+.delete {
+    color: #aa1c1c;
+    background-color: transparent;
+    border-color: transparent;
+    width: 70px;
+    font-size: 30px;
+}
+
+.delete:hover {
+    color: #e45757;
+}
+
+.edit {
+    color: #6e6c6c;
+    background-color: transparent;
+    border-color: transparent;
+    width: 70px;
+    font-size: 30px;
+}
+
+.edit:hover {
+    color: #afabab;
+}
+
+.download {
+    color: #c2bcbc;
+    background-color: transparent;
+    border-color: transparent;
+    width: 70px;
+    font-size: 30px;
+}
+
+.download:hover {
+    color: #dbd8d8;
+}
