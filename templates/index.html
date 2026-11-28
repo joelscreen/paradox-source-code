@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Paradox Source Code</title>
+        <link rel="stylesheet" href="{{url_for('static', filename='main.css')}}">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    </head>
+    <body>
+        <div class="container">
+            <div class="wallpaper-container">
+                <img src="{{url_for('static', filename='wallpaper.jpg')}}" alt="walllpaper", class="wallpaper">
+            </div>
+            <div style="font-size: 35px; text-align: center;">PARADOX SOURCE CODE</div>
+            <br>
+            <div class="panel">
+                <button class="download" onclick="alert('ACCESS UNAUTHORIZED')"><i class="fa-solid fa-download"></i></button>
+                <button class="edit" onclick="alert('ACCESS UNAUTHORIZED')"><i class="fa-solid fa-pen"></i></button>
+                <button class="delete" id="delete"><i class="fa-solid fa-trash"></i></button>
+            </div>
+            <br>
+            <div class="files-container">
+                <div class="files" id="files">
+                    REPOSITORY IS EMPTY
+                </div>
+            </div>
+            <br>
+            <br>
+            <div class="readme-container">
+                <div class="readme" id="readme">
+                    
+                </div>
+            </div>
+        </div>
+        <script src="{{url_for('static', filename='main.js')}}"></script>
+    </body>
+</html>
